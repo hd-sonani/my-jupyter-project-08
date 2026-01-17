@@ -1,0 +1,9 @@
+OrderID,Region,Product,Sales
+101,North,Laptop,55000
+102,South,Mobile,30000
+103,East,Tablet,20000
+104,West,Laptop,60000
+105,North,Mobile,28000
+106,South,Tablet,22000
+107,East,Laptop,58000
+108,West,Mobile,32000
